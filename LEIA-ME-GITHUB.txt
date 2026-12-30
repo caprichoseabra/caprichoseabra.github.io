@@ -1,0 +1,38 @@
+CAPRICHO SEABRA — V8 GITHUB (SEM SUPABASE)
+
+O que mudou
+- O catálogo lê a disponibilidade de data/availability.json.
+- admin.html permite pesquisar, filtrar, marcar produtos e preparar alterações.
+- GitHub Actions valida as alterações e grava o arquivo de disponibilidade.
+- Não há senha, token pessoal nem chave secreta no JavaScript público.
+
+PUBLICAÇÃO INICIAL
+1. Abra o repositório oficial https://github.com/caprichoseabra/caprichoseabra.github.io.
+2. Envie TODO o conteúdo desta pasta capricho-seabra-site para a raiz do repositório (incluindo a pasta oculta .github).
+3. Em Settings > Pages, configure a publicação conforme o método já usado pelo seu site. Se publicar a partir de uma branch, selecione a branch e a pasta raiz (/).
+4. Em Settings > Actions > General > Workflow permissions, habilite “Read and write permissions”. Salve.
+5. O arquivo admin-config.js já está configurado para caprichoseabra/caprichoseabra.github.io. Não coloque token ou senha nele.
+6. Faça commit/push. Aguarde a publicação do Pages.
+
+COMO ALTERAR PRODUTOS
+1. Abra seu site em /admin.html.
+2. Pesquise e marque os produtos desejados. As alterações ficam preparadas na página.
+3. Clique “Copiar alterações”.
+4. Clique “Abrir GitHub Actions”.
+5. Abra o workflow “Atualizar disponibilidade do catálogo”, clique “Run workflow”.
+6. Cole o JSON no campo “Cole o JSON copiado do painel administrativo” e execute.
+7. Aguarde o workflow terminar com sucesso. O catálogo consulta o arquivo a cada 30 segundos; atualize a página se necessário.
+
+SEGURANÇA E LIMITAÇÕES
+- A autorização é feita pelo GitHub: somente pessoas com permissão de escrita no repositório podem executar o workflow.
+- O painel público não grava no GitHub e não contém token. Ele apenas prepara os dados; a execução final acontece na interface autenticada do GitHub.
+- Não conceda acesso de escrita ao repositório a pessoas que não devam alterar a disponibilidade.
+- Este fluxo exige conta GitHub com permissão de escrita e confirmação no GitHub Actions. Não é login separado por senha dentro do site.
+- A publicação do GitHub Pages pode ter pequeno atraso. A consulta do catálogo é repetida a cada 30 segundos.
+
+ESTADO INICIAL
+- Beijinho e Coco com Abóbora começam como indisponíveis.
+- Os demais produtos seguem o cadastro inicial existente no V7.
+
+IMPORTANTE
+Antes de considerar o sistema pronto, faça o teste real em um repositório: altere um produto de teste, execute o workflow, confirme a atualização do JSON e confira o catálogo em outro aparelho.

@@ -1,0 +1,5 @@
+CAPRICHO SEABRA — PAINEL ADMINISTRATIVO
+
+Este arquivo foi substituído pelas instruções da versão GitHub.
+Consulte LEIA-ME-GITHUB.txt para configurar a publicação e usar o painel admin.html.
+Não configure Supabase: esta versão não utiliza Supabase.
