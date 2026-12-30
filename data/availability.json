@@ -1,0 +1,634 @@
+{
+  "version": 1,
+  "updated_at": "initial",
+  "products": {
+    "Beijinho": {
+      "available": false,
+      "categories": [
+        "Sorvetes por peso"
+      ]
+    },
+    "Coco com Abóbora": {
+      "available": false,
+      "categories": [
+        "Sorvetes por peso"
+      ]
+    },
+    "Abacaxi ao Vinho": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso",
+        "Potes clássicos",
+        "Picolés · Milk"
+      ]
+    },
+    "Açaí com Cookie": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso"
+      ]
+    },
+    "Açaí com Iogurte": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso"
+      ]
+    },
+    "Açaí com Leitinho": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso"
+      ]
+    },
+    "Açaí com Paçoca": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso"
+      ]
+    },
+    "Açaí com R. de Morango": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso"
+      ]
+    },
+    "Açaí Tradicional": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso"
+      ]
+    },
+    "Banana com Nutella": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso"
+      ]
+    },
+    "BomBom": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso"
+      ]
+    },
+    "Capricho Roche": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso"
+      ]
+    },
+    "Céu Azul": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso",
+        "Geladinhos gourmet"
+      ]
+    },
+    "Chiclete": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso",
+        "Cremosinhos"
+      ]
+    },
+    "Chocolate": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso",
+        "Picolés · Milk",
+        "Cremosinhos"
+      ]
+    },
+    "Chocolate Trufado": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso",
+        "Potes trufados"
+      ]
+    },
+    "Chocomenta": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso"
+      ]
+    },
+    "Coco": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso",
+        "Potes clássicos",
+        "Picolés · Milk",
+        "Geladinhos gourmet"
+      ]
+    },
+    "Cookie": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso"
+      ]
+    },
+    "Creme": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso"
+      ]
+    },
+    "Creme de Tapioca": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso"
+      ]
+    },
+    "Cupuaçu": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso",
+        "Cremosinhos"
+      ]
+    },
+    "Doce de Leite": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso"
+      ]
+    },
+    "Flocos": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso",
+        "Potes clássicos",
+        "Picolés · Milk"
+      ]
+    },
+    "Iogurte com Amarena": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso"
+      ]
+    },
+    "Iogurte com Maracujá": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso"
+      ]
+    },
+    "Lambada": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso",
+        "Potes trufados"
+      ]
+    },
+    "Leitinho com Chocotine": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso"
+      ]
+    },
+    "Maracujá": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso",
+        "Picolés · Fruta",
+        "Cremosinhos"
+      ]
+    },
+    "Milho": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso"
+      ]
+    },
+    "Morango": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso",
+        "Potes clássicos",
+        "Picolés · Milk",
+        "Cremosinhos"
+      ]
+    },
+    "Morango Trufado": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso",
+        "Potes trufados"
+      ]
+    },
+    "Ninho Trufado": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso"
+      ]
+    },
+    "Ouro Branco": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso"
+      ]
+    },
+    "Ovomaltine": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso"
+      ]
+    },
+    "Passas ao Rum": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso"
+      ]
+    },
+    "Pistache": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso"
+      ]
+    },
+    "Prestígio": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso"
+      ]
+    },
+    "Tentação": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso"
+      ]
+    },
+    "Torta de Limão": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso"
+      ]
+    },
+    "Unicórnio": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso"
+      ]
+    },
+    "Uva ao Creme": {
+      "available": true,
+      "categories": [
+        "Sorvetes por peso"
+      ]
+    },
+    "Capricho Rocher": {
+      "available": true,
+      "categories": [
+        "Potes clássicos"
+      ]
+    },
+    "Napolitano": {
+      "available": true,
+      "categories": [
+        "Potes clássicos"
+      ]
+    },
+    "Grego": {
+      "available": true,
+      "categories": [
+        "Potes trufados"
+      ]
+    },
+    "Leite Trufado": {
+      "available": true,
+      "categories": [
+        "Potes trufados"
+      ]
+    },
+    "Napolitano Trufado": {
+      "available": true,
+      "categories": [
+        "Potes trufados"
+      ]
+    },
+    "Pote de açaí tradicional 1 kg": {
+      "available": true,
+      "categories": [
+        "Potes"
+      ]
+    },
+    "Premium Creme de Avelã — 330 ml": {
+      "available": true,
+      "categories": [
+        "Açaí no copo"
+      ]
+    },
+    "Premium Creme de Avelã — 500 ml": {
+      "available": true,
+      "categories": [
+        "Açaí no copo"
+      ]
+    },
+    "Premium Cookies — 330 ml": {
+      "available": true,
+      "categories": [
+        "Açaí no copo"
+      ]
+    },
+    "Premium Cookies — 500 ml": {
+      "available": true,
+      "categories": [
+        "Açaí no copo"
+      ]
+    },
+    "Casadinho — 330 ml": {
+      "available": true,
+      "categories": [
+        "Açaí no copo"
+      ]
+    },
+    "Casadinho — 500 ml": {
+      "available": true,
+      "categories": [
+        "Açaí no copo"
+      ]
+    },
+    "Tradicional — 330 ml": {
+      "available": true,
+      "categories": [
+        "Açaí no copo"
+      ]
+    },
+    "Tradicional — 500 ml": {
+      "available": true,
+      "categories": [
+        "Açaí no copo"
+      ]
+    },
+    "Monte do Seu Jeito — 330 ml": {
+      "available": true,
+      "categories": [
+        "Açaí no copo"
+      ]
+    },
+    "Monte do Seu Jeito — 500 ml": {
+      "available": true,
+      "categories": [
+        "Açaí no copo"
+      ]
+    },
+    "Abacaxi": {
+      "available": true,
+      "categories": [
+        "Picolés · Fruta",
+        "Cremosinhos"
+      ]
+    },
+    "Limão": {
+      "available": true,
+      "categories": [
+        "Picolés · Fruta"
+      ]
+    },
+    "Uva": {
+      "available": true,
+      "categories": [
+        "Picolés · Fruta",
+        "Cremosinhos"
+      ]
+    },
+    "Amendoim": {
+      "available": true,
+      "categories": [
+        "Picolés · Milk"
+      ]
+    },
+    "Coco Queimado": {
+      "available": true,
+      "categories": [
+        "Picolés · Milk"
+      ]
+    },
+    "Goiaba": {
+      "available": true,
+      "categories": [
+        "Picolés · Milk"
+      ]
+    },
+    "Kiwi": {
+      "available": true,
+      "categories": [
+        "Picolés · Milk"
+      ]
+    },
+    "Leite Condensado": {
+      "available": true,
+      "categories": [
+        "Picolés · Milk"
+      ]
+    },
+    "Manga": {
+      "available": true,
+      "categories": [
+        "Picolés · Milk"
+      ]
+    },
+    "Milho Verde": {
+      "available": true,
+      "categories": [
+        "Picolés · Milk"
+      ]
+    },
+    "Mini Saia": {
+      "available": true,
+      "categories": [
+        "Picolés · Milk"
+      ]
+    },
+    "Skimo — coco com casquinha de chocolate": {
+      "available": true,
+      "categories": [
+        "Picolés · Skimo"
+      ]
+    },
+    "Skimolac — todo chocolate branco": {
+      "available": true,
+      "categories": [
+        "Picolés · Skimo"
+      ]
+    },
+    "Brigadeiro — todo chocolate com granulado": {
+      "available": true,
+      "categories": [
+        "Picolés · Trufados"
+      ]
+    },
+    "Sedução — morango, recheio de calda de morango e casquinha de chocolate": {
+      "available": true,
+      "categories": [
+        "Picolés · Trufados"
+      ]
+    },
+    "Trufa — todo chocolate com recheio de calda de chocolate": {
+      "available": true,
+      "categories": [
+        "Picolés · Trufados"
+      ]
+    },
+    "Açaí com banana": {
+      "available": true,
+      "categories": [
+        "Cremosinhos"
+      ]
+    },
+    "Coco branco": {
+      "available": true,
+      "categories": [
+        "Cremosinhos"
+      ]
+    },
+    "Frutas tropicais": {
+      "available": true,
+      "categories": [
+        "Cremosinhos"
+      ]
+    },
+    "Blue Ice": {
+      "available": true,
+      "categories": [
+        "Cremosinhos"
+      ]
+    },
+    "Leite condensado": {
+      "available": true,
+      "categories": [
+        "Cremosinhos"
+      ]
+    },
+    "Morango do Amor": {
+      "available": true,
+      "categories": [
+        "Geladinhos gourmet"
+      ]
+    },
+    "Paçoca com Doce de Leite": {
+      "available": true,
+      "categories": [
+        "Geladinhos gourmet"
+      ]
+    },
+    "Ninho com Nutella": {
+      "available": true,
+      "categories": [
+        "Geladinhos gourmet"
+      ]
+    },
+    "Ninho com Geleia de Morango": {
+      "available": true,
+      "categories": [
+        "Geladinhos gourmet"
+      ]
+    },
+    "Delícia de Abacaxi": {
+      "available": true,
+      "categories": [
+        "Geladinhos gourmet"
+      ]
+    },
+    "Menta com Nutella": {
+      "available": true,
+      "categories": [
+        "Geladinhos gourmet"
+      ]
+    },
+    "Oreo": {
+      "available": true,
+      "categories": [
+        "Geladinhos gourmet"
+      ]
+    },
+    "Mousse de Maracujá": {
+      "available": true,
+      "categories": [
+        "Geladinhos gourmet"
+      ]
+    },
+    "Coquinho": {
+      "available": true,
+      "categories": [
+        "Geladinhos gourmet"
+      ]
+    },
+    "Ninho com Gotas de Chocolate": {
+      "available": true,
+      "categories": [
+        "Geladinhos gourmet"
+      ]
+    },
+    "Morango Cravejado": {
+      "available": true,
+      "categories": [
+        "Geladinhos gourmet"
+      ]
+    },
+    "Pudim": {
+      "available": true,
+      "categories": [
+        "Geladinhos gourmet"
+      ]
+    },
+    "Creme Cookies": {
+      "available": true,
+      "categories": [
+        "Adicionais"
+      ]
+    },
+    "Creme de Leitinho": {
+      "available": true,
+      "categories": [
+        "Adicionais"
+      ]
+    },
+    "Creme de Avelã": {
+      "available": true,
+      "categories": [
+        "Adicionais"
+      ]
+    },
+    "Geleia de Morango": {
+      "available": true,
+      "categories": [
+        "Adicionais"
+      ]
+    },
+    "Paçoca": {
+      "available": true,
+      "categories": [
+        "Adicionais"
+      ]
+    },
+    "Granola": {
+      "available": true,
+      "categories": [
+        "Adicionais"
+      ]
+    },
+    "Ninho": {
+      "available": true,
+      "categories": [
+        "Adicionais"
+      ]
+    },
+    "Finis": {
+      "available": true,
+      "categories": [
+        "Adicionais"
+      ]
+    },
+    "Água mineral sem gás": {
+      "available": true,
+      "categories": [
+        "Bebidas"
+      ]
+    },
+    "Água mineral com gás": {
+      "available": true,
+      "categories": [
+        "Bebidas"
+      ]
+    }
+  }
+}
